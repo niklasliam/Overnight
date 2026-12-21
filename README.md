@@ -10,7 +10,7 @@ A young woman is trying to get home after a night out. Her phone is the only way
 
 ## My role
 
-I was the gameplay and UI programmer responsible for player controls, the in-game phone, the opening sequence and the main and pause menus. I also integrated audio and assets. We built Overnight in our third semester as a team of eight, with two additional voice actors.
+I was the gameplay and UI programmer responsible for player controls, the in-game phone, the opening sequence and the main and pause menus. I also integrated audio and assets. We built Overnight in our third semester as a team of eight, with five additional voice actors.
 
 ## What happens when the phone opens?
 
