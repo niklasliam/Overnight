@@ -4,13 +4,19 @@
 
 A young woman is trying to get home after a night out. Her phone is the only way to read messages, check the map and request a ride. Using it means standing still on a dark street.
 
-[**Download the gameplay demo (54 seconds)**](https://github.com/niklasliam/Overnight/releases/download/windows-2026-06-30/Overnight-Gameplay.mp4) · [**Download the Windows game (740 MiB)**](https://github.com/niklasliam/Overnight/releases/download/windows-2026-06-30/Overnight-Windows-x64.zip) · [**Explore the C++ samples**](Code)
+[**Download the gameplay demo (54 seconds)**](https://github.com/niklasliam/Overnight/releases/download/windows-2026-06-30/Overnight-Gameplay.mp4) · [**Download the Windows game (740 MiB)**](https://github.com/niklasliam/Overnight/releases/download/windows-2026-06-30/Overnight-Windows-x64.zip) · [**Player controls**](Code/Source/ProjectOvernightCharacter.cpp) · [**All contributions**](Code/Directory.md)
 
 [![The player stops by a car, opens the phone, reads a conversation and checks the map.](media/phone.gif)](https://github.com/niklasliam/Overnight/releases/download/windows-2026-06-30/Overnight-Gameplay.mp4)
 
 ## My role
 
 I was the gameplay and UI programmer responsible for player controls, the in-game phone, the opening sequence and the main and pause menus. I also integrated audio and assets. We built Overnight in our third semester as a team of eight, with five additional voice actors.
+
+## Player controls
+
+I implemented the controls in Unreal’s [character class](Code/Source/ProjectOvernightCharacter.cpp). Movement, camera look and the input bindings extend the Unreal template. I added sprinting, crouching and the transitions between gameplay, the phone and pause. The [header](Code/Source/ProjectOvernightCharacter.h) describes the division of work on this class.
+
+[Follow the code by feature](Code/README.md) · [Browse 135 commits and asset changes](Code/History.md)
 
 ## What happens when the phone opens?
 
@@ -36,7 +42,4 @@ The game runs without the Unreal Editor. GitHub's automatic source archives cont
 
 ## About the source
 
-These are selected C++ files and excerpts from the team's private RemasterBranch at `17f6467`. They depend on the original project, Unreal Blueprints and assets. The Windows build is dated June 30, 2026. Its exact source revision is unconfirmed.
-
-I wrote the phone home screen and the menu and character logic shown here. The character excerpt includes additional checks by BigMoneyMichael. The pause menu includes small contributions from BigMoneyMichael and AesirSkadi. Art, animation, audio and level design are a team effort.
-
+The [source directory](Code/Directory.md) covers my work on the private RemasterBranch at `17f6467`, including earlier prototypes. The excerpts require the original Unreal project. The team created the art, animation, audio and environments. The Windows build is dated June 30, 2026. Its exact source revision is unconfirmed.

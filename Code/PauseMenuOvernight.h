@@ -1,3 +1,9 @@
+// Overnight | Niklas Mosbach | PauseMenuOvernight.h
+// Project revision 17f6467 | Source/ProjectOvernight/Private/PauseMenuOvernight.h
+// Shared file. Other contributors in this revision: AesirSkadi.
+// Changes by teammates are identified below by original line number.
+// AesirSkadi | 204, 206
+
 /*****************************************************************************
 * Project: Overnight
 * File   : PauseMenuOvernight.h

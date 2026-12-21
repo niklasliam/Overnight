@@ -1,3 +1,8 @@
+// Overnight | Niklas Mosbach | MainMenuOvernight.cpp
+// Project revision 17f6467 | Source/ProjectOvernight/Private/MainMenuOvernight.cpp
+// Additional contributors in the file history: mifeeey.
+// Git attributes this revision to niklasliam. Engine templates and team assets are separate.
+
 #include "MainMenuOvernight.h"
 #include "Components/Button.h"
 #include "Kismet/KismetSystemLibrary.h"
@@ -409,5 +414,3 @@ void UMainMenuOvernight::OnSFXVolumeChanged(float Value)
 	//Activate sound mix so override works
 	UGameplayStatics::PushSoundMixModifier(this, SFXMix);
 }
-
-

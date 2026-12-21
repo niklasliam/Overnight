@@ -1,3 +1,7 @@
+// Overnight | Niklas Mosbach | MainMenuOvernight.h
+// Project revision 17f6467 | Source/ProjectOvernight/Private/MainMenuOvernight.h
+// Git attributes this revision to niklasliam. Engine templates and team assets are separate.
+
 /*****************************************************************************
 * Project: Overnight
 * File   : MainMenuOvernight.h

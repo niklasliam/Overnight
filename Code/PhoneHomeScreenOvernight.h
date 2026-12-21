@@ -1,3 +1,7 @@
+// Overnight | Niklas Mosbach | PhoneHomeScreenOvernight.h
+// Project revision 17f6467 | Source/ProjectOvernight/Private/PhoneHomeScreenOvernight.h
+// Git attributes this revision to niklasliam. Engine templates and team assets are separate.
+
 /*****************************************************************************
 * Project: Overnight
 * File   : PhoneHomeScreenOvernight.h

@@ -1,3 +1,7 @@
+// Overnight | Niklas Mosbach | PhoneHomeScreenOvernight.cpp
+// Project revision 17f6467 | Source/ProjectOvernight/Private/PhoneHomeScreenOvernight.cpp
+// Git attributes this revision to niklasliam. Engine templates and team assets are separate.
+
 #include "PhoneHomeScreenOvernight.h"
 #include "MapsAppWidgetOvernight.h"
 #include "UberAppWidgetOvernight.h"

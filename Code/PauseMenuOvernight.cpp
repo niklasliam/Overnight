@@ -1,3 +1,10 @@
+// Overnight | Niklas Mosbach | PauseMenuOvernight.cpp
+// Project revision 17f6467 | Source/ProjectOvernight/Private/PauseMenuOvernight.cpp
+// Shared file. Other contributors in this revision: AesirSkadi, BigMoneyMichael.
+// Changes by teammates are identified below by original line number.
+// AesirSkadi | 229, 250, 271
+// BigMoneyMichael | 5
+
 #include "PauseMenuOvernight.h"
 #include "Components/Button.h"
 #include "Kismet/KismetSystemLibrary.h"
@@ -647,5 +654,3 @@ void UPauseMenuOvernight::ActivateDefaultWidget()
 		return;
 	}
 }
-
-
