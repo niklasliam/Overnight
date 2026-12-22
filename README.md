@@ -1,16 +1,16 @@
 # Overnight
 
-**Survival horror · Unreal Engine 5.5 · C++ · Windows**
+**Survival horror · Unreal Engine 5.5 · C++ · Windows · About 3 months**
 
 A young woman is trying to get home after a night out. Her phone is the only way to read messages, check the map and request a ride. Using it means standing still on a dark street.
 
-[**Download the gameplay demo (54 seconds)**](https://github.com/niklasliam/Overnight/releases/download/windows-2026-06-30/Overnight-Gameplay.mp4) · [**Download the Windows game (740 MiB)**](https://github.com/niklasliam/Overnight/releases/download/windows-2026-06-30/Overnight-Windows-x64.zip) · [**Player controls**](Code/Source/ProjectOvernightCharacter.cpp) · [**All contributions**](Code/Directory.md)
+[**Full walkthrough · spoilers**](WALKTHROUGH.md) · [**Download the gameplay demo (54 seconds)**](https://github.com/niklasliam/Overnight/releases/download/windows-2026-06-30/Overnight-Gameplay.mp4) · [**Download the Windows game (740 MiB)**](https://github.com/niklasliam/Overnight/releases/download/windows-2026-06-30/Overnight-Windows-x64.zip) · [**Player controls**](Code/Source/ProjectOvernightCharacter.cpp) · [**All contributions**](Code/Directory.md)
 
 [![The player stops by a car, opens the phone, reads a conversation and checks the map.](media/phone.gif)](https://github.com/niklasliam/Overnight/releases/download/windows-2026-06-30/Overnight-Gameplay.mp4)
 
 ## My role
 
-I was the gameplay and UI programmer responsible for player controls, the in-game phone, the opening sequence and the main and pause menus. I also integrated audio and assets. We built Overnight in our third semester as a team of eight, with five additional voice actors.
+I was the gameplay and UI programmer responsible for player controls, the in-game phone, the opening sequence and the main and pause menus. I also integrated audio and assets. Eight of us built Overnight in our third semester, with additional help from voice actors.
 
 ## Player controls
 
@@ -18,7 +18,7 @@ I implemented the controls in Unreal’s [character class](Code/Source/ProjectOv
 
 [Follow the code by feature](Code/README.md) · [Browse 135 commits and asset changes](Code/History.md)
 
-## What happens when the phone opens?
+## How the phone changes player input
 
 Try opening the phone mid-sprint. The character stops moving and the cursor appears. You can now click through messages without turning the camera. Closing the phone hands control back to the player.
 
